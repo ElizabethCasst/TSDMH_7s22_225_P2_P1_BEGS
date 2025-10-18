@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Encuesta">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        >
+        <TextView
+            android:id="@+id/p1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/p1"
+            android:textSize="18sp"
+            android:textColor="@android:color/black"
+            android:layout_marginTop="16dp" />
+
+        <RadioGroup
+            android:id="@+id/rg1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/p1a" android:text="@string/p1res1" android:onClick="pre1"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p1b" android:text="@string/p1res2" android:onClick="pre1"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p1c" android:text="@string/p1res3" android:onClick="pre1"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+
+        <TextView android:id="@+id/p2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/p2" android:textSize="18sp" android:textColor="@android:color/black" android:layout_marginTop="16dp"/>
+        <RadioGroup android:id="@+id/rg2" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/p2a" android:text="@string/p2res1" android:onClick="pre2"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p2b" android:text="@string/p2res2" android:onClick="pre2"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p2c" android:text="@string/p2res3" android:onClick="pre2"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+
+        <TextView android:id="@+id/p3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/p3" android:textSize="18sp" android:textColor="@android:color/black" android:layout_marginTop="16dp"/>
+        <RadioGroup android:id="@+id/rg3" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/p3a" android:text="@string/p3res1" android:onClick="pre3"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p3b" android:text="@string/p3res2" android:onClick="pre3"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p3c" android:text="@string/p3res3" android:onClick="pre3"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+
+        <TextView android:id="@+id/p4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/p4" android:textSize="18sp" android:textColor="@android:color/black" android:layout_marginTop="16dp"/>
+        <RadioGroup android:id="@+id/rg4" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/p4a" android:text="@string/p4res1" android:onClick="pre4"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p4b" android:text="@string/p4res2" android:onClick="pre4"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p4c" android:text="@string/p4res3" android:onClick="pre4"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+        >
+        <TextView android:id="@+id/p5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/p5" android:textSize="18sp" android:textColor="@android:color/black" android:layout_marginTop="16dp"/>
+        <RadioGroup android:id="@+id/rg5" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/p5a" android:text="@string/p5res1" android:onClick="pre5"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p5b" android:text="@string/p5res2" android:onClick="pre5"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p5c" android:text="@string/p5res3" android:onClick="pre5"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+
+        <TextView android:id="@+id/p6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/p6" android:textSize="18sp" android:textColor="@android:color/black" android:layout_marginTop="16dp"/>
+        <RadioGroup android:id="@+id/rg6" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/p6a" android:text="@string/p6res1" android:onClick="pre6"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p6b" android:text="@string/p6res2" android:onClick="pre6"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p6c" android:text="@string/p6res3" android:onClick="pre6"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+
+        <TextView android:id="@+id/p7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/p7" android:textSize="18sp" android:textColor="@android:color/black" android:layout_marginTop="16dp"/>
+        <RadioGroup android:id="@+id/rg7" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/p7a" android:text="@string/p7res1" android:onClick="pre7"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p7b" android:text="@string/p7res2" android:onClick="pre7"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p7c" android:text="@string/p7res3" android:onClick="pre7"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+
+        <TextView android:id="@+id/p8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/p8" android:textSize="18sp" android:textColor="@android:color/black" android:layout_marginTop="16dp"/>
+        <RadioGroup android:id="@+id/rg8" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/p8a" android:text="@string/p8res1" android:onClick="pre8"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p8b" android:text="@string/p8res2" android:onClick="pre8"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p8c" android:text="@string/p8res3" android:onClick="pre8"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+        >
+        <TextView android:id="@+id/p9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/p9" android:textSize="18sp" android:textColor="@android:color/black" android:layout_marginTop="16dp"/>
+        <RadioGroup android:id="@+id/rg9" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/p9a" android:text="@string/p9res1" android:onClick="pre9"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p9b" android:text="@string/p9res2" android:onClick="pre9"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p9c" android:text="@string/p9res3" android:onClick="pre9"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+
+        <TextView android:id="@+id/p10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/p10" android:textSize="18sp" android:textColor="@android:color/black" android:layout_marginTop="16dp"/>
+        <RadioGroup android:id="@+id/rg10" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/p10a" android:text="@string/p10res1" android:onClick="pre10"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p10b" android:text="@string/p10res2" android:onClick="pre10"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p10c" android:text="@string/p10res3" android:onClick="pre10"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+        <TextView android:id="@+id/p11" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/p11" android:textSize="18sp" android:textColor="@android:color/black" android:layout_marginTop="16dp"/>
+        <RadioGroup android:id="@+id/rg11" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/p11a" android:text="@string/p11res1" android:onClick="pre11"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p11b" android:text="@string/p11res2" android:onClick="pre11"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p11c" android:text="@string/p11res3" android:onClick="pre11"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+
+        <TextView android:id="@+id/p12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/p12" android:textSize="18sp" android:textColor="@android:color/black" android:layout_marginTop="16dp"/>
+        <RadioGroup android:id="@+id/rg12" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/p12a" android:text="@string/p12res1" android:onClick="pre12" android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p12b" android:text="@string/p12res2" android:onClick="pre12" android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p12c" android:text="@string/p12res3" android:onClick="pre12" android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+
+        <TextView android:id="@+id/p13" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/p13" android:textSize="18sp" android:textColor="@android:color/black" android:layout_marginTop="16dp"/>
+        <RadioGroup android:id="@+id/rg13" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/p13a" android:text="@string/p13res1" android:onClick="pre13"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p13b" android:text="@string/p13res2" android:onClick="pre13"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p13c" android:text="@string/p13res3" android:onClick="pre13" android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+
+        <TextView android:id="@+id/p14" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/p14" android:textSize="18sp" android:textColor="@android:color/black" android:layout_marginTop="16dp"/>
+        <RadioGroup android:id="@+id/rg14" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/p14a" android:text="@string/p14res1" android:onClick="pre14"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p14b" android:text="@string/p14res2" android:onClick="pre14"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p14c" android:text="@string/p14res3" android:onClick="pre14"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+
+        <TextView android:id="@+id/p15" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/p15" android:textSize="18sp" android:textColor="@android:color/black" android:layout_marginTop="16dp"/>
+        <RadioGroup android:id="@+id/rg15" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/p15a" android:text="@string/p15res1" android:onClick="pre15"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p15b" android:text="@string/p15res2" android:onClick="pre15"  android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/p15c" android:text="@string/p15res3" android:onClick="pre15" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </RadioGroup>
+<Button
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:id="@+id/puntaje"
+    android:onClick="but"
+    android:text="@string/cali" />
+        <TextView android:id="@+id/vacio" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vac" android:textSize="18sp" android:textColor="@android:color/black" android:layout_marginTop="16dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

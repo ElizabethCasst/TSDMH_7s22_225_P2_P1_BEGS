@@ -1,0 +1,98 @@
+<resources>
+    <string name="titulo">Ingenieria en sistemas computacionales</string>
+    <string name="app_name">TSDMH_7S22_225_Pdos_puno</string>
+    <string name="cali">Puntaje</string>
+    <string name="vac"> </string>
+
+
+    <!-- Pregunta 1 -->
+    <string name="p1">¿Qué es un sistema computacional?</string>
+    <string name="p1res1">a) Un conjunto de cables y pantallas</string>
+    <string name="p1res2">b) Un grupo de programas que no interactúan</string>
+    <string name="p1res3">c) La combinación de hardware, software y usuario</string>
+
+    <!-- Pregunta 2 -->
+    <string name="p2">¿Qué componente se encarga de procesar la información en una computadora?</string>
+    <string name="p2res1">a) Disco duro</string>
+    <string name="p2res2">b) Memoria RAM</string>
+    <string name="p2res3">c) CPU</string>
+
+    <!-- Pregunta 3 -->
+    <string name="p3">¿Qué significa la sigla “CPU”?</string>
+    <string name="p3res1">a) Central Power Unit</string>
+    <string name="p3res2">b) Central Processing Unit</string>
+    <string name="p3res3">c) Computer Personal Unit</string>
+
+    <!-- Pregunta 4 -->
+    <string name="p4">¿Cuál es el sistema binario?</string>
+    <string name="p4res1">a) El sistema de numeración base 8</string>
+    <string name="p4res2">b) El sistema de numeración base 2</string>
+    <string name="p4res3">c) El sistema base 10</string>
+
+    <!-- Pregunta 5 -->
+    <string name="p5">¿Qué tipo de lenguaje usa directamente el procesador?</string>
+    <string name="p5res1">a) Lenguaje de alto nivel</string>
+    <string name="p5res2">b) Lenguaje máquina</string>
+    <string name="p5res3">c) Lenguaje ensamblador</string>
+
+    <!-- Pregunta 6 -->
+    <string name="p6">¿Qué es un algoritmo?</string>
+    <string name="p6res1">a) Un error del sistema</string>
+    <string name="p6res2">b) Un conjunto de pasos ordenados para resolver un problema</string>
+    <string name="p6res3">c) Un tipo de variable</string>
+
+    <!-- Pregunta 7 -->
+    <string name="p7">¿Cuál de los siguientes es un lenguaje de programación?</string>
+    <string name="p7res1">a) HTML</string>
+    <string name="p7res2">b) Python</string>
+    <string name="p7res3">c) XML</string>
+
+    <!-- Pregunta 8 -->
+    <string name="p8">¿Qué función cumple el sistema operativo?</string>
+    <string name="p8res1">a) Ejecutar directamente el hardware</string>
+    <string name="p8res2">b) Servir de intermediario entre el usuario y el hardware</string>
+    <string name="p8res3">c) Solo mostrar gráficos</string>
+
+    <!-- Pregunta 9 -->
+    <string name="p9">¿Cuál de los siguientes NO es un sistema operativo?</string>
+    <string name="p9res1">a) Linux</string>
+    <string name="p9res2">b) Windows</string>
+    <string name="p9res3">c) Google Chrome</string>
+
+    <!-- Pregunta 10 -->
+    <string name="p10">¿Qué tipo de memoria pierde la información al apagar el equipo?</string>
+    <string name="p10res1">a) ROM</string>
+    <string name="p10res2">b) RAM</string>
+    <string name="p10res3">c) Disco duro</string>
+
+    <!-- Pregunta 11 -->
+    <string name="p11">¿Qué es una base de datos?</string>
+    <string name="p11res1">a) Un programa para crear imágenes</string>
+    <string name="p11res2">b) Un conjunto organizado de información</string>
+    <string name="p11res3">c) Un sistema operativo</string>
+
+    <!-- Pregunta 12 -->
+    <string name="p12">¿Qué modelo se utiliza comúnmente para representar bases de datos?</string>
+    <string name="p12res1">a) Modelo relacional</string>
+    <string name="p12res2">b) Modelo abstracto</string>
+    <string name="p12res3">c) Modelo lineal</string>
+
+    <!-- Pregunta 13 -->
+    <string name="p13">¿Qué significa el acrónimo “IP”?</string>
+    <string name="p13res1">a) Internal Process</string>
+    <string name="p13res2">b) Internet Protocol</string>
+    <string name="p13res3">c) Information Path</string>
+
+    <!-- Pregunta 14 -->
+    <string name="p14">¿Qué componente de red se utiliza para conectar diferentes redes entre sí?</string>
+    <string name="p14res1">a) Switch</string>
+    <string name="p14res2">b) Router</string>
+    <string name="p14res3">c) Hub</string>
+
+    <!-- Pregunta 15 -->
+    <string name="p15">¿Cuál de las siguientes áreas pertenece a la ingeniería en sistemas?</string>
+    <string name="p15res1">a) Medicina interna</string>
+    <string name="p15res2">b) Inteligencia artificial</string>
+    <string name="p15res3">c) Contabilidad</string>
+
+</resources>
